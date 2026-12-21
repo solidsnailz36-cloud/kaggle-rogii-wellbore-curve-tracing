@@ -1,0 +1,34 @@
+{
+  "split_sha256": "6429c8055cd8e07339a195df375f0918103ba844bf2cc10097d2beba33ac91c2",
+  "checkpoint": "final",
+  "threshold": 0.5,
+  "overall": {
+    "pq": 0.3429689920191441,
+    "baseline": 0.7156244521241355,
+    "delta": -0.37265546010499134,
+    "missed": 2.544558601589448,
+    "spurious": 5.483180041039243,
+    "inference_seconds": 7.960206800776247
+  },
+  "dense": {
+    "pq": 0.4215913508684177,
+    "baseline": 0.5481501206631946,
+    "delta": -0.12655876979477682,
+    "missed": 4.491327786839226,
+    "spurious": 6.0900110089616675,
+    "inference_seconds": 9.842943354300223
+  },
+  "other": {
+    "pq": 0.29383001773834805,
+    "baseline": 0.8202959092872235,
+    "delta": -0.5264658915488754,
+    "missed": 1.3278278608083376,
+    "spurious": 5.103910686087727,
+    "inference_seconds": 6.783496454823762
+  },
+  "peak_reserved_bytes": 3286237184,
+  "peak_rss_kib": 5507700,
+  "step": 123556,
+  "policy": "300 largest tracks by unique mask cells",
+  "recheck_peak_reserved": 620756992
+}
