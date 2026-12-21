@@ -24,8 +24,17 @@ The oracle uses ground-truth masks to measure geometric loss. The trained model 
 - **src/** contains selected preprocessing, training, graph construction and evaluation scripts.
 - **r1_inst_native/** contains the query decoder, matching loss, synthetic data generator, oracle and evaluation code.
 - **reports/** contains aggregate geometry, overfitting and end-to-end metrics.
-- **docs/** contains the competition notes and a detailed postmortem.
+- **docs/** covers the competition, experimental results, architecture and project retrospective.
 
 These research scripts require separately obtained competition inputs, the official scoring module, local split metadata and model weights. Adapt the workspace paths before running. The aggregate reports can be read directly.
 
-[Project postmortem](docs/POSTMORTEM.md) ? [Competition notes](docs/COMPETITION.md) ? [R1 evaluation](reports/recheck.json)
+## 文档导航
+
+| 文档 | 内容 |
+| --- | --- |
+| [项目复盘](docs/POSTMORTEM.md) | 中文完整复盘、核心结果与求职展示要点 |
+| [实验演进](docs/EXPERIMENT_LOG.md) | P0 至 R1 的量化对比、失败案例与误差分析 |
+| [架构设计](docs/ARCHITECTURE_NOTES.md) | 两条技术路线、验证协议与工程规范 |
+| [赛题说明](docs/COMPETITION.md) | 任务定义与评分规则 |
+
+[R1 evaluation](reports/recheck.json)
